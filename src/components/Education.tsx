@@ -9,8 +9,8 @@ export function Education() {
           <p className="eyebrow">Education</p>
           <h2>Learning that supports the work.</h2>
           <p className="section-intro">
-            A MERN development course at HNS, completed last year, and a completed matriculation
-            with a science background.
+            Ongoing HSC-1 at The Smart College, a MERN development course at HNS completed last
+            year, and a completed matriculation with a science background.
           </p>
         </Reveal>
         <ol className="timeline">

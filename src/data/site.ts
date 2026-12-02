@@ -97,6 +97,12 @@ export const services = [
 
 export const education = [
   {
+    title: 'HSC-1',
+    place: 'The Smart College',
+    meta: 'Ongoing',
+    points: ['Currently pursuing Higher Secondary Certificate, Part 1.'],
+  },
+  {
     title: 'MERN Stack Development',
     place: 'HNS',
     meta: 'Completed last year',
