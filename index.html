@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f3ee" />
+    <title>Muhammad Zain Sohail — MERN Stack Developer</title>
+    <meta
+      name="description"
+      content="Muhammad Zain Sohail is a MERN stack developer who designs and builds modern websites, web applications, and interactive products for real clients."
+    />
+    <meta property="og:title" content="Muhammad Zain Sohail — MERN Stack Developer" />
+    <meta
+      property="og:description"
+      content="A professional portfolio of client websites, web applications, and creative browser projects by Muhammad Zain Sohail."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Muhammad Zain Sohail — MERN Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Client websites, web applications, and creative browser projects by Muhammad Zain Sohail."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Muhammad Zain Sohail",
+        "jobTitle": "MERN Stack Developer",
+        "email": "mailto:zsezain@gmail.com",
+        "telephone": "+923218156356",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Karachi"
+        },
+        "knowsAbout": ["MERN stack", "React", "Node.js", "Web design"]
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var key = 'portfolio-theme';
+          var stored = localStorage.getItem(key);
+          var theme = stored === 'light' || stored === 'dark'
+            ? stored
+            : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.style.colorScheme = theme;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#12110f' : '#f6f3ee');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
